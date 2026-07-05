@@ -13,6 +13,7 @@ A responsive Netflix landing page clone built using **HTML** and **CSS** as part
 * Kids profile section
 * Clean layout using Flexbox
 * Styled buttons, inputs, and typography
+* Responsive - use of media query
 
 ## 🛠️ Built With
 
