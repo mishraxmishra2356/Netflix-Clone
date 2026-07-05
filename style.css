@@ -1,7 +1,10 @@
   * {
       padding: 0;
       margin: 0;
-
+      box-sizing: border-box;
+  }
+  body{
+   background-color: black;
   }
 
   .main {
@@ -26,7 +29,8 @@
 
   nav {
       display: flex;
-      max-width: 75vw;
+      width:90%;
+      max-width: 1200px;
       margin:auto; 
       justify-content: space-between;
       align-items: center;
@@ -71,7 +75,8 @@
 
   }
   .cont{
-    margin-top:200px;
+   padding:100px;
+   min-height: calc(80vh - 80px);
     display:flex;
     align-items: center;
     justify-content:center;
@@ -103,13 +108,16 @@
     font-weight:300; 
   }
 input{
-    width:360px;
+    width:100%;
     border: 2px solid rgba(255, 255, 255, 0.29);
     height: 55px;
     position: relative;
     z-index:2;
     background:rgba(0, 0, 0, 0.638);
     border-radius:3px;
+    max-width:380px;
+    padding:0 15px;
+    box-sizing: border-box;
   }
   input::placeholder{
     padding:10px;
@@ -130,12 +138,16 @@ input{
       z-index: 2;
       color:white;
       border:none;
-      width: 175px;
+      width: 100%;
+      max-width:220px;
       height:55px;
       border-radius: 5px;
       font-family: 'Times New Roman', Times, serif;
       font-size:x-large;
       font-weight: 100;
+  }
+  .separation{
+   border:4px solid rgb(36, 36, 36);
   }
  .container1{
     border:3px solid black;
@@ -146,6 +158,9 @@ input{
     justify-content: center;
     align-items: center;
     gap:160px;
+    width:100%;
+    max-width:1200px;
+    margin:auto;
  }
  .head1{
     color:white;
@@ -158,7 +173,8 @@ input{
     color:white;
     font-family: 'Times New Roman', Times, serif;
     font-size:x-large;
-    width:35vw;
+    width:100%;
+    max-width: 550px;
  }
  .tv{
     position: relative;
@@ -166,15 +182,18 @@ input{
  .tv img{
     position: relative;
     z-index: 2;
+    width:100%;
+    max-width: 500px;
  }
  .tv video{
     position:absolute;
     z-index:1;
-    top:93px;
-    right:77px;
+    top:81px;
+    right: 40px;
+    width: 25vw;
+    height: 25vh;
  }
  .container2{
-    border-top:10px solid rgb(26, 26, 26);
     height:70vh;
     background-color: black;
     display:flex;
@@ -182,6 +201,9 @@ input{
     justify-content: center;
     align-items: center;
     gap:160px;
+    width:100%;
+    max-width:1200px;
+      margin:auto;
  }
   .tv2{
     position: relative;
@@ -189,12 +211,14 @@ input{
  .tv2 img{
     position: relative;
     z-index: 2;
+    width:100%;
+    max-width: 500px;
  }
  .tv2 video{
     position:absolute;
     z-index:1;
     top:16px;
-    right:127px;
+    right:100px;
     width:61%;
     height:61%;
  }
@@ -207,5 +231,93 @@ input{
     justify-content: center;
     align-items: center;
     gap:160px;
-    border-top:10px solid rgb(26, 26, 26);
+    width:100%;
+    max-width:1200px;
+      margin:auto;
  }
+ .kids img{
+   width:100%;
+   max-width:500px;
+ }
+ @media  (max-width:768px){
+   nav{
+      width:95%;
+   }
+   .logo{
+      width:120px;
+   }
+   .btn2{
+      width:90px;
+      margin:5px;
+   }
+  .cont1{
+    font-size:2rem;
+    text-align:center;
+}
+
+.cont2{
+    font-size:1.3rem;
+    text-align:center;
+}
+
+.cont3{
+    font-size:1rem;
+    text-align:center;
+}
+
+.cont4{
+    flex-direction:column;
+    width:100%;
+}
+
+input{
+    width:90%;
+}
+
+.btn3{
+    width:90%;
+    max-width:350px;
+}
+
+.container1,
+.container2,
+.container3{
+    flex-direction:column;
+    gap:40px;
+    height:auto;
+    padding:60px 20px;
+    text-align:center;
+    width:100%;
+}
+
+.container2{
+    flex-direction:column-reverse;
+}
+.tv img,
+.tv2 img{
+    width:100%;
+    max-width:450px;
+}
+
+.head1{
+    font-size:2rem;
+}
+
+p{
+    font-size:1.2rem;
+}
+ .tv video{
+        top:17%;
+        right:13%;
+        width:73%;
+        height:auto;
+    }
+
+    .tv2 video{
+        top:8%;
+        right:24%;
+        width:52%;
+        height:auto;
+    }
+}
+ 
